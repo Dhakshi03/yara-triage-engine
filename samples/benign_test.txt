@@ -1,0 +1,17 @@
+Harmless test fixture for the YARA triage engine. This file is NOT malware;
+it only contains marker words so the detection rules produce visible matches.
+
+Process-injection markers:
+VirtualAllocEx WriteProcessMemory CreateRemoteThread
+
+Persistence marker:
+Software\Microsoft\Windows\CurrentVersion\Run
+
+Command-execution markers:
+cmd.exe /c    WScript.Shell
+
+Network / C2 markers:
+http://203.0.113.10/update
+
+Demo threat-intel marker string:
+evil-c2-marker
