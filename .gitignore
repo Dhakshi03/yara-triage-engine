@@ -1,0 +1,23 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Triage runtime output
+reports/
+*.report.json
+scan_report.json
+triage_batch.csv
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Never commit real samples
+samples/live/
